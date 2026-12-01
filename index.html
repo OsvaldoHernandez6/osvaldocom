@@ -263,6 +263,26 @@ html[lang="es"] [data-l="en"], html[lang="en"] [data-l="es"] { display: none !im
 .spec div { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
 @media (min-width: 560px) { .spec div { grid-template-columns: 11rem 1fr; gap: 16px; } }
 .spec dt { color: var(--muted); padding-top: .25em; }
+.own { margin-top: 72px; }
+.own-h { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.own-h h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 3.6vw, 3.1rem); line-height: 1; letter-spacing: -.015em; }
+.own-h h3 em { color: var(--accent); }
+.own-h .mono { color: var(--muted); }
+.tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .tools { grid-template-columns: 1fr 1fr; } .tools li + li { border-left: 1px solid var(--rule); } }
+.tools li { border-bottom: 1px solid var(--rule); }
+.tools a { display: flex; flex-direction: column; gap: 14px; height: 100%; padding: 28px 12px 30px; color: inherit; text-decoration: none; transition: background .2s, color .2s; }
+@media (min-width: 900px) { .tools a { padding: 32px 28px 34px; } }
+.tools .no { color: var(--muted); display: flex; justify-content: space-between; }
+.tools h4 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1; letter-spacing: -.02em; margin: 0; }
+.tools p { color: var(--muted); max-width: 32em; margin: 0; }
+.tools .tags { color: var(--ink); line-height: 1.7; border-left: 2px solid var(--accent); padding-left: 10px; }
+.tools .go { margin-top: auto; padding-top: 8px; display: flex; align-items: center; gap: 10px; }
+.tools .go .arr { font-family: var(--serif); font-size: 1.6rem; line-height: 1; transition: transform .2s; }
+.tools a:hover, .tools a:focus-visible { background: var(--accent); color: var(--on-accent); }
+.tools a:hover p, .tools a:hover .no, .tools a:hover .tags, .tools a:focus-visible p, .tools a:focus-visible .no, .tools a:focus-visible .tags { color: var(--on-accent); border-color: var(--on-accent); }
+.tools a:hover .arr { transform: translate(4px, -4px); }
+@media (prefers-reduced-motion: reduce) { .tools a, .tools .arr { transition: none; } }
 .spec dd { margin: 0; }
 
 /* contact */
@@ -500,6 +520,33 @@ body { padding-bottom: 52px; }
         <div><dt class="mono"><span data-l="es">Equipos</span><span data-l="en">Teams</span></dt><dd>Monday, Trello, Slack, Basecamp</dd></div>
         <div><dt class="mono"><span data-l="es">Certificaciones</span><span data-l="en">Certifications</span></dt><dd>Facebook Blueprint, Google Fundamentals, Programmatic <span data-l="es">y otras</span><span data-l="en">and more</span></dd></div>
       </dl>
+    </div>
+
+    <div class="own">
+      <div class="own-h">
+        <h3><span data-l="es">Herramientas de <em>IA</em> propias</span><span data-l="en">Proprietary <em>AI</em> tools</span></h3>
+        <span class="mono"><span data-l="es">Demos en vivo</span><span data-l="en">Live demos</span></span>
+      </div>
+      <ul class="tools">
+        <li>
+          <a href="https://ejemplo-ecosistema.vercel.app/" target="_blank" rel="noopener">
+            <span class="no mono"><span>/01</span><span>Dashboard</span></span>
+            <h4><span data-l="es">Ecosistema digital</span><span data-l="en">Digital ecosystem</span></h4>
+            <p><span data-l="es">Dashboard que muestra de forma fácil de entender los medios propios y pagados. Se conecta vía API a Meta Ads, Google y otras plataformas.</span><span data-l="en">A dashboard that makes owned and paid media easy to understand. Connects via API to Meta Ads, Google and other platforms.</span></p>
+            <p class="tags mono">Meta Ads · Google Ads · GA4 · Instagram · API</p>
+            <span class="go mono"><span data-l="es">Ver demo</span><span data-l="en">View demo</span> <span class="arr" aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://radarejemplo.vercel.app/" target="_blank" rel="noopener">
+            <span class="no mono"><span>/02</span><span>Radar</span></span>
+            <h4><span data-l="es">Radar de competencias</span><span data-l="en">Competitor radar</span></h4>
+            <p><span data-l="es">Levanta 3 competidores y todo lo que pasa en sus ecosistemas digitales: contenidos, engagement, anuncios y más, en Meta, Google y LinkedIn.</span><span data-l="en">Tracks 3 competitors and everything happening across their digital ecosystems: content, engagement, ads and more, on Meta, Google and LinkedIn.</span></p>
+            <p class="tags mono">Meta · Google · LinkedIn · <span data-l="es">Contenidos · Engagement · Anuncios</span><span data-l="en">Content · Engagement · Ads</span></p>
+            <span class="go mono"><span data-l="es">Ver demo</span><span data-l="en">View demo</span> <span class="arr" aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
 
