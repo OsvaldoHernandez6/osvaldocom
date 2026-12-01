@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Osvaldo Hernández Ortiz — Marketing Digital, Social Media & Performance</title>
-<meta name="description" content="Osvaldo Hernández Ortiz. Estratega en Marketing Digital, Social Media y Performance. Más de 15 años en agencias, fundador de Páramo, Head Digital en Himalaya y docente.">
+<title>Osvaldo Hernández Ortiz — Marketing Digital, Performance & IA</title>
+<meta name="description" content="Osvaldo Hernández Ortiz. Estratega en Marketing Digital, Social Media, Performance e IA aplicada. Desarrolla herramientas de IA propias para medición y benchmark. Más de 15 años en agencias, fundador de Páramo, Head Digital en Himalaya y docente.">
 <meta property="og:title" content="Osvaldo Hernández Ortiz — Marketing Digital & Performance">
-<meta property="og:description" content="Estrategia, contenido y performance. +15 años en agencias. Santiago de Chile.">
+<meta property="og:description" content="Estrategia, contenido, performance e IA aplicada. +15 años en agencias. Santiago de Chile.">
 <meta property="og:image" content="foto.jpg">
 <meta name="theme-color" content="#f1ede4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141412'/%3E%3Ccircle cx='23' cy='9' r='4' fill='%23e8480c'/%3E%3C/svg%3E">
@@ -263,11 +263,43 @@ html[lang="es"] [data-l="en"], html[lang="en"] [data-l="es"] { display: none !im
 .spec div { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
 @media (min-width: 560px) { .spec div { grid-template-columns: 11rem 1fr; gap: 16px; } }
 .spec dt { color: var(--muted); padding-top: .25em; }
+
+/* ---------- IA aplicada ---------- */
+.ai-tag { color: var(--accent); font-weight: 600; }
+.nav-ai sup { font-weight: 700; }
+.nav-ai { color: var(--accent); }
+.ai-band {
+  --paper: #11110f; --paper-2: #1b1a17; --ink: #efeae0; --muted: #b2ac9f;
+  --rule: rgba(239,234,224,.22); --hair: rgba(239,234,224,.14); --accent: #ff6a2b; --on-accent: #11110f;
+  background: var(--paper); color: var(--ink); padding: 0 0 96px; position: relative; overflow: hidden;
+}
+:root[data-theme="dark"] .ai-band { background: #1b1a17; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ai-band { background: #1b1a17; } }
+@media (min-width: 900px) { .ai-band { padding-bottom: 130px; } }
+.ai-band::after {
+  content: ""; position: absolute; right: -18vw; top: 8%; width: 62vw; height: 62vw; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,106,43,.22), transparent 62%); pointer-events: none;
+}
+.ai-band .frame { position: relative; z-index: 1; }
+.ticker { background: var(--accent); color: var(--on-accent); overflow: hidden; white-space: nowrap; border-bottom: 1px solid var(--accent); }
+.ticker .tk { display: inline-flex; gap: 22px; padding: 12px 0; animation: tick 38s linear infinite; }
+.ticker i { font-style: normal; opacity: .6; }
+@keyframes tick { to { transform: translateX(-50%); } }
+.ai-head { padding-top: 72px; display: grid; gap: 28px; }
+@media (min-width: 900px) { .ai-head { padding-top: 110px; grid-template-columns: 7fr 5fr; column-gap: 64px; align-items: end; } .ai-kicker { grid-column: 1 / -1; } }
+.ai-kicker { color: var(--accent); }
+.ai-title { font-family: var(--serif); font-weight: 400; font-size: clamp(3rem, 9vw, 8.4rem); line-height: .88; letter-spacing: -.035em; margin: 0; }
+.ai-title em { color: var(--accent); }
+.ai-lead { font-size: 1.1rem; line-height: 1.55; color: var(--muted); max-width: 30em; margin: 0; }
+.ai-uses { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--rule); }
+@media (min-width: 900px) { .ai-uses { grid-template-columns: repeat(4, 1fr); } }
+.ai-uses li { padding: 18px 12px 18px 0; border-bottom: 1px solid var(--rule); display: flex; gap: 10px; align-items: baseline; }
+.ai-uses b { color: var(--accent); }
 .own { margin-top: 72px; }
 .own-h { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
 .own-h h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 3.6vw, 3.1rem); line-height: 1; letter-spacing: -.015em; }
 .own-h h3 em { color: var(--accent); }
-.own-h .mono { color: var(--muted); }
+.own-h .mono { color: var(--muted); white-space: nowrap; }
 .tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; }
 @media (min-width: 900px) { .tools { grid-template-columns: 1fr 1fr; } .tools li + li { border-left: 1px solid var(--rule); } }
 .tools li { border-bottom: 1px solid var(--rule); }
@@ -337,6 +369,7 @@ body { padding-bottom: 52px; }
   <div class="frame">
     <a class="mark mono" href="#top" aria-label="Osvaldo Hernández Ortiz — inicio"><i aria-hidden="true"></i>O.H.O.</a>
     <nav class="idx mono" aria-label="Índice">
+      <a href="#ia" class="nav-ai"><sup>AI</sup><span data-l="es">IA aplicada</span><span data-l="en">Applied AI</span></a>
       <a href="#perfil"><sup>01</sup><span data-l="es">Perfil</span><span data-l="en">Profile</span></a>
       <a href="#servicios"><sup>02</sup><span data-l="es">Servicios</span><span data-l="en">Services</span></a>
       <a href="#trayectoria"><sup>03</sup><span data-l="es">Trayectoria</span><span data-l="en">Track record</span></a>
@@ -356,7 +389,7 @@ body { padding-bottom: 52px; }
   <!-- ======= HERO ======= -->
   <section class="hero frame" id="top">
     <div class="meta mono">
-      <div><span data-l="es">Disciplina</span><span data-l="en">Discipline</span>Marketing Digital / Performance</div>
+      <div><span data-l="es">Disciplina</span><span data-l="en">Discipline</span>Marketing Digital / Performance / <b class="ai-tag">IA</b></div>
       <div><span data-l="es">Base</span><span data-l="en">Based in</span>Santiago, Chile — <time id="clock">--:--</time> CLT</div>
       <div><span data-l="es">Estado</span><span data-l="en">Status</span><b class="live"><span data-l="es">Abierto a proyectos</span><span data-l="en">Open to projects</span></b></div>
       <div><span data-l="es">Idiomas de trabajo</span><span data-l="en">Working languages</span>ES / EN</div>
@@ -377,8 +410,8 @@ body { padding-bottom: 52px; }
       </figure>
 
       <p class="statement">
-        <span data-l="es">Ayudo a marcas, agencias y emprendedores a convertir <em>atención</em> en <u>resultados medibles</u>, uniendo estrategia, contenido y performance. Más de 15 años haciéndolo desde agencias, desde mi propia agencia y desde el aula.</span>
-        <span data-l="en">I help brands, agencies and founders turn <em>attention</em> into <u>measurable results</u> by bringing strategy, content and performance together. 15+ years doing it from agencies, from my own agency and from the classroom.</span>
+        <span data-l="es">Ayudo a marcas, agencias y emprendedores a convertir <em>atención</em> en <u>resultados medibles</u>, uniendo estrategia, contenido, performance e <u>inteligencia artificial</u>. Más de 15 años haciéndolo desde agencias, desde mi propia agencia y desde el aula.</span>
+        <span data-l="en">I help brands, agencies and founders turn <em>attention</em> into <u>measurable results</u> by bringing strategy, content, performance and <u>artificial intelligence</u> together. 15+ years doing it from agencies, from my own agency and from the classroom.</span>
       </p>
 
       <div class="reach">
@@ -392,6 +425,61 @@ body { padding-bottom: 52px; }
         <a class="row-link" href="https://www.linkedin.com/in/osvaldohernandez" target="_blank" rel="noopener">
           <span class="k mono">in</span><strong>LinkedIn</strong><span class="arr" aria-hidden="true">↗</span>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= IA APLICADA ======= -->
+  <section class="ai-band" id="ia" aria-labelledby="hai">
+    <div class="ticker mono" aria-hidden="true"><div class="tk">
+      <span>Claude</span><i>✦</i><span>Codex</span><i>✦</i><span>ElevenLabs</span><i>✦</i><span>Midjourney</span><i>✦</i><span>Lovable</span><i>✦</i><span>Freepik Spaces</span><i>✦</i><span>APIs Meta · Google · LinkedIn</span><i>✦</i><span>Vercel</span><i>✦</i>
+      <span>Claude</span><i>✦</i><span>Codex</span><i>✦</i><span>ElevenLabs</span><i>✦</i><span>Midjourney</span><i>✦</i><span>Lovable</span><i>✦</i><span>Freepik Spaces</span><i>✦</i><span>APIs Meta · Google · LinkedIn</span><i>✦</i><span>Vercel</span><i>✦</i>
+    </div></div>
+    <div class="frame">
+      <div class="ai-head">
+        <p class="mono ai-kicker"><b class="live"><span data-l="es">IA aplicada · en uso diario</span><span data-l="en">Applied AI · in daily use</span></b></p>
+        <h2 id="hai" class="ai-title">
+          <span data-l="es">No uso la IA:<br>construyo <em>con</em> ella.</span>
+          <span data-l="en">I don't just use AI:<br>I build <em>with</em> it.</span>
+        </h2>
+        <p class="ai-lead">
+          <span data-l="es">La IA es parte central de cómo trabajo: investigo, analizo, produzco contenido y desarrollo mis propias herramientas para que las marcas entiendan sus datos y a su competencia en minutos, no en semanas.</span>
+          <span data-l="en">AI is at the core of how I work: I research, analyze, produce content and build my own tools so brands understand their data and their competitors in minutes, not weeks.</span>
+        </p>
+      </div>
+
+      <ol class="ai-uses mono">
+        <li><b>01</b><span data-l="es">Investigación y benchmark</span><span data-l="en">Research & benchmark</span></li>
+        <li><b>02</b><span data-l="es">Dashboards conectados por API</span><span data-l="en">API-connected dashboards</span></li>
+        <li><b>03</b><span data-l="es">Contenido, voz e imagen</span><span data-l="en">Content, voice & image</span></li>
+        <li><b>04</b><span data-l="es">Desarrollo web y automatización</span><span data-l="en">Web dev & automation</span></li>
+      </ol>
+
+      <div class="own">
+        <div class="own-h">
+          <h3><span data-l="es">Herramientas de <em>IA</em> propias</span><span data-l="en">Proprietary <em>AI</em> tools</span></h3>
+          <span class="mono"><span data-l="es">Demos en vivo</span><span data-l="en">Live demos</span></span>
+        </div>
+        <ul class="tools">
+          <li>
+            <a href="https://ejemplo-ecosistema.vercel.app/" target="_blank" rel="noopener">
+              <span class="no mono"><span>/01</span><span>Dashboard</span></span>
+              <h4><span data-l="es">Ecosistema digital</span><span data-l="en">Digital ecosystem</span></h4>
+              <p><span data-l="es">Dashboard que muestra de forma fácil de entender los medios propios y pagados. Se conecta vía API a Meta Ads, Google y otras plataformas.</span><span data-l="en">A dashboard that makes owned and paid media easy to understand. Connects via API to Meta Ads, Google and other platforms.</span></p>
+              <p class="tags mono">Meta Ads · Google Ads · GA4 · Instagram · API</p>
+              <span class="go mono"><span data-l="es">Ver demo</span><span data-l="en">View demo</span> <span class="arr" aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://radarejemplo.vercel.app/" target="_blank" rel="noopener">
+              <span class="no mono"><span>/02</span><span>Radar</span></span>
+              <h4><span data-l="es">Radar de competencias</span><span data-l="en">Competitor radar</span></h4>
+              <p><span data-l="es">Levanta 3 competidores y todo lo que pasa en sus ecosistemas digitales: contenidos, engagement, anuncios y más, en Meta, Google y LinkedIn.</span><span data-l="en">Tracks 3 competitors and everything happening across their digital ecosystems: content, engagement, ads and more, on Meta, Google and LinkedIn.</span></p>
+              <p class="tags mono">Meta · Google · LinkedIn · <span data-l="es">Contenidos · Engagement · Anuncios</span><span data-l="en">Content · Engagement · Ads</span></p>
+              <span class="go mono"><span data-l="es">Ver demo</span><span data-l="en">View demo</span> <span class="arr" aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
@@ -522,32 +610,6 @@ body { padding-bottom: 52px; }
       </dl>
     </div>
 
-    <div class="own">
-      <div class="own-h">
-        <h3><span data-l="es">Herramientas de <em>IA</em> propias</span><span data-l="en">Proprietary <em>AI</em> tools</span></h3>
-        <span class="mono"><span data-l="es">Demos en vivo</span><span data-l="en">Live demos</span></span>
-      </div>
-      <ul class="tools">
-        <li>
-          <a href="https://ejemplo-ecosistema.vercel.app/" target="_blank" rel="noopener">
-            <span class="no mono"><span>/01</span><span>Dashboard</span></span>
-            <h4><span data-l="es">Ecosistema digital</span><span data-l="en">Digital ecosystem</span></h4>
-            <p><span data-l="es">Dashboard que muestra de forma fácil de entender los medios propios y pagados. Se conecta vía API a Meta Ads, Google y otras plataformas.</span><span data-l="en">A dashboard that makes owned and paid media easy to understand. Connects via API to Meta Ads, Google and other platforms.</span></p>
-            <p class="tags mono">Meta Ads · Google Ads · GA4 · Instagram · API</p>
-            <span class="go mono"><span data-l="es">Ver demo</span><span data-l="en">View demo</span> <span class="arr" aria-hidden="true">↗</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="https://radarejemplo.vercel.app/" target="_blank" rel="noopener">
-            <span class="no mono"><span>/02</span><span>Radar</span></span>
-            <h4><span data-l="es">Radar de competencias</span><span data-l="en">Competitor radar</span></h4>
-            <p><span data-l="es">Levanta 3 competidores y todo lo que pasa en sus ecosistemas digitales: contenidos, engagement, anuncios y más, en Meta, Google y LinkedIn.</span><span data-l="en">Tracks 3 competitors and everything happening across their digital ecosystems: content, engagement, ads and more, on Meta, Google and LinkedIn.</span></p>
-            <p class="tags mono">Meta · Google · LinkedIn · <span data-l="es">Contenidos · Engagement · Anuncios</span><span data-l="en">Content · Engagement · Ads</span></p>
-            <span class="go mono"><span data-l="es">Ver demo</span><span data-l="en">View demo</span> <span class="arr" aria-hidden="true">↗</span></span>
-          </a>
-        </li>
-      </ul>
-    </div>
   </section>
 
   <!-- ======= 05 CONTACTO ======= -->
@@ -591,8 +653,8 @@ body { padding-bottom: 52px; }
 
   /* language */
   var T = {
-    es: { wa: "Hola Osvaldo, vi tu sitio web y me gustaría conversar sobre un proyecto.", subj: "Contacto desde tu sitio web", next: "EN", nextLbl: "Switch to English", dark: "Oscuro", light: "Claro", copied: "Copiado ✓", title: "Osvaldo Hernández Ortiz — Marketing Digital, Social Media & Performance" },
-    en: { wa: "Hi Osvaldo, I saw your website and would like to talk about a project.", subj: "Contact from your website", next: "ES", nextLbl: "Cambiar a español", dark: "Dark", light: "Light", copied: "Copied ✓", title: "Osvaldo Hernández Ortiz — Digital Marketing, Social Media & Performance" }
+    es: { wa: "Hola Osvaldo, vi tu sitio web y me gustaría conversar sobre un proyecto.", subj: "Contacto desde tu sitio web", next: "EN", nextLbl: "Switch to English", dark: "Oscuro", light: "Claro", copied: "Copiado ✓", title: "Osvaldo Hernández Ortiz — Marketing Digital, Performance & IA" },
+    en: { wa: "Hi Osvaldo, I saw your website and would like to talk about a project.", subj: "Contact from your website", next: "ES", nextLbl: "Cambiar a español", dark: "Dark", light: "Light", copied: "Copied ✓", title: "Osvaldo Hernández Ortiz — Digital Marketing, Performance & AI" }
   };
   function setLang(l) {
     root.lang = l;
