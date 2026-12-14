@@ -2,13 +2,14 @@
 
 Sitio personal de **Osvaldo Hernández Ortiz**, especialista en Marketing Digital, Social Media y Performance.
 
-HTML, CSS y JavaScript puro en un solo archivo (`index.html`), sin frameworks ni proceso de build.
+CV online. HTML, CSS y JavaScript puro en `index.html`, sin frameworks ni proceso de build. Fuentes e imágenes locales en `fonts/` e `img/`.
 
 ## Características
 
 - Bilingüe español / inglés (detecta el idioma del navegador).
 - Modo claro y oscuro (respeta la preferencia del sistema).
-- Control de tamaño de texto (A− / A+), base de 18px.
+- Botón "Descargar CV": imprime el sitio como un CV A4 de 2 páginas (Guardar como PDF).
+- Herramientas de IA propias con capturas en `img/`.
 - Accesible: navegación por teclado, contraste AA, respeta `prefers-reduced-motion`.
 - Contacto directo por WhatsApp y correo, con mensaje prellenado según el idioma.
 
@@ -16,8 +17,8 @@ HTML, CSS y JavaScript puro en un solo archivo (`index.html`), sin frameworks ni
 
 ```
 index.html   → todo el sitio
-foto.jpg     → retrato (opcional; si no existe se muestra un marcador)
-cv.pdf       → currículum (opcional)
+img/         → foto (osvaldo.webp / .jpg) y capturas de las herramientas
+fonts/       → Inter Tight y JetBrains Mono (woff2)
 ```
 
 ## Publicar en GitHub Pages
